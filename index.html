@@ -64,6 +64,12 @@ body[data-view="code"] .pane-design{display:none}
 .shots.wide img{height:300px}
 .link{font-weight:500;color:var(--accent)}
 .more{margin:0;padding-top:24px;border-top:1px solid var(--line);color:var(--muted)}
+.exp{display:grid;grid-template-columns:5fr 7fr;gap:32px;padding:28px 0;border-top:1px solid var(--line)}
+.exp h3{font-size:24px;font-weight:700;margin-bottom:6px}
+.exp .when{color:var(--muted);margin:0}
+.exp ul{margin:0;padding-left:18px;color:var(--muted)}
+.exp li{margin-bottom:6px}
+@media (max-width:760px){.exp{grid-template-columns:1fr;gap:12px}}
 .cert-main{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--warm);border-radius:14px;padding:24px;margin-bottom:32px}
 .cert-main h3{font-size:28px;margin-bottom:8px}
 .cert-main p{margin:0 0 12px;color:var(--muted);max-width:60ch}
@@ -93,7 +99,7 @@ footer{padding:40px 0 56px;color:var(--muted);font-size:15px}
 <div class="wrap">
   <header class="top">
     <a class="logo" href="#top">Hafizullah</a>
-    <nav aria-label="Main"><a href="#work">Work</a><a href="#certificates">Certificates</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Main"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
   </header>
 
   <main id="top">
@@ -290,6 +296,36 @@ resultView.setText(
       <p class="more">See all my repositories on <a class="link" href="https://github.com/Hafizullah-hub">GitHub</a>.</p>
     </section>
 
+    <section id="experience" aria-labelledby="exp-h">
+      <h2 id="exp-h">Experience and education</h2>
+      <div class="exp">
+        <div><h3>IT Intern</h3><p class="when">George Kent (Malaysia) Berhad, IT Department, Puchong<br>Sept 2026 – Dec 2026</p></div>
+        <ul>
+          <li>Troubleshoot and resolve end-user hardware, software and network issues, including a Windows boot failure and network outages.</li>
+          <li>Set up workstations for new staff, including Windows installation, antivirus, network access and printers.</li>
+          <li>Maintain IT asset inventory records and securely wipe hard drives before disposal.</li>
+        </ul>
+      </div>
+      <div class="exp">
+        <div><h3>Bachelor of Information Technology (Hons.)</h3><p class="when">Universiti Teknologi MARA (UiTM), Machang<br>Sept 2023 – present</p></div>
+        <ul>
+          <li>CGPA 3.78, on the Dean’s List in all 6 semesters.</li>
+          <li>Coursework: Mobile Technology and Development, Database Management Systems, Object-Oriented Programming, Web Technology and Application, Human Computer Interaction, Information Systems Engineering.</li>
+        </ul>
+      </div>
+      <div class="exp">
+        <div><h3>Kolej Matrikulasi Kelantan</h3><p class="when">July 2022 – May 2023</p></div>
+        <ul><li>Module 1: Pure Science, CGPA 3.92, MUET Band 3.5.</li></ul>
+      </div>
+      <div class="exp">
+        <div><h3>Technical and Logistics Bureau</h3><p class="when">AI Aware: Students Digital Literacy Program<br>11 June 2026</p></div>
+        <ul>
+          <li>Checked that technical equipment was ready and working, and ran the PA system and music during the program.</li>
+          <li>Booked university vans for committee members, set up banners and managed room bookings for training and rehearsals.</li>
+        </ul>
+      </div>
+    </section>
+
     <section id="certificates" aria-labelledby="cert-h">
       <h2 id="cert-h">Certificates</h2>
       <div class="cert-main">
@@ -327,12 +363,13 @@ resultView.setText(
       <h2 id="about-h">About me</h2>
       <div class="about">
         <div>
-          <p>I’m Mohamad Hafizullah bin Din, a Bachelor of Information Technology (Hons.) student at Universiti Teknologi MARA (UiTM). I like planning how an app should look and then building it myself.</p>
-          <p>My projects so far cover Android apps in Java and Kotlin, a REST API in Node.js, a full-stack inventory app, UI/UX prototyping, and an Android app that uses the Gemini API. I’m looking for an internship or a junior role.</p>
+          <p>I’m Mohamad Hafizullah bin Din, a final-year Bachelor of Information Technology (Hons.) student at Universiti Teknologi MARA (UiTM) with a CGPA of 3.78 and a place on the Dean’s List in all 6 semesters. I’m also doing an IT support internship at George Kent (Malaysia) Berhad. I like planning how an app should look and then building it myself.</p>
+          <p>My projects so far cover Android apps in Java and Kotlin, a REST API in Node.js, a full-stack inventory app, UI/UX prototyping, and an Android app that uses the Gemini API. I’m looking for an entry-level role in IT support or software development.</p>
         </div>
         <div class="skills">
           <div><h3>Design</h3><ul><li>Mobile app layouts</li><li>Dashboard design</li><li>Wireframes &amp; IA</li><li>Prototyping &amp; heuristic evaluation</li></ul></div>
-          <div><h3>Development</h3><ul><li>Kotlin and Java (Android, Jetpack Compose)</li><li>Node.js, Express, Next.js</li><li>MongoDB and Firebase</li><li>HTML, CSS, JavaScript, Python</li></ul></div>
+          <div><h3>Development</h3><ul><li>Kotlin and Java (Android, Jetpack Compose)</li><li>Node.js, Express, Next.js</li><li>MongoDB and Firebase</li><li>HTML, CSS, JavaScript, Python</li><li>Scikit-learn and SentenceTransformers</li><li>JUnit 5 and Mockito</li></ul></div>
+          <div><h3>IT support</h3><ul><li>Hardware and network troubleshooting</li><li>Windows installation and deployment</li><li>IT asset management</li><li>Microsoft 365</li></ul></div>
         </div>
       </div>
     </section>
@@ -340,7 +377,7 @@ resultView.setText(
     <section id="contact" class="contact" aria-labelledby="contact-h">
       <h2 id="contact-h">Let’s work together</h2>
       <a class="big" href="mailto:mohdhafizullah2004@gmail.com">mohdhafizullah2004@gmail.com</a>
-      <p style="margin:24px 0 0"><a class="link" href="https://github.com/Hafizullah-hub">github.com/Hafizullah-hub</a></p>
+      <p style="margin:24px 0 0"><a class="link" href="https://github.com/Hafizullah-hub">github.com/Hafizullah-hub</a><br><a class="link" href="https://www.linkedin.com/in/hafizullah04">linkedin.com/in/hafizullah04</a></p>
     </section>
   </main>
 
